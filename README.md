@@ -1,6 +1,6 @@
-# Forja
+# Albion_App_Joneshys
 
-Herramienta local para Albion Online: precios de recursos, inventario, plan de venta, viajes de comercio, refinado y builds. Uso personal; sin relación con Sandbox Interactive GmbH.
+**Forja**: herramienta local para Albion Online: precios de recursos, inventario, plan de venta, viajes de comercio, refinado y builds. Uso personal; sin relación con Sandbox Interactive GmbH.
 
 ## Inicio rápido (Git Bash o WSL)
 ```bash
@@ -35,4 +35,3 @@ La app las carga sola cuando cambia `version` en `index.json`. Son datos tuyos: 
 
 - «Inventario → Farmear» usa `public/farm.json`; se regenera con `npm run farm`.
 - Tras vender o refinar en el juego, pulsa «Ya lo vendí» o «Ya lo refiné» (se puede deshacer). El juego no permite leer tu inventario.
-# Albion_App_Joneshys
