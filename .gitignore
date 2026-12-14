@@ -1,0 +1,11 @@
+node_modules/
+front/dist/
+front/public/catalog.json
+front/public/recipes.json
+tests/output/
+.env
+rea/
+inventario/
+guias/
+front/public/inventario.json
+front/public/capturas/
